@@ -1,0 +1,17 @@
+[package]
+name = "quant-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+quant-core.workspace = true
+quant-broker.workspace = true
+quant-data.workspace = true
+quant-analytics.workspace = true
+quant-strategies.workspace = true
+rust_decimal.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+rayon.workspace = true

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "quant-rs"
+version = "0.1.0"
+description = "High-performance Rust event-driven quantitative backtesting engine with Python SDK"
+requires-python = ">=3.9"
+
+[tool.maturin]
+manifest-path = "../crates/quant-py/Cargo.toml"
+features = ["extension-module"]
+module-name = "quant_rs"

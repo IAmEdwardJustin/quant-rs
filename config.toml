@@ -1,0 +1,37 @@
+# Default quant-rs multi-market backtest configuration
+
+data_dir = "data"
+symbols = ["600519.SH", "000001.SZ", "IF2506.CFFEX", "RB2510.SHFE"]
+latency_ms = 50
+
+[broker]
+initial_capital = "1000000"
+slippage_bps = "2"
+max_volume_ratio = "0.10"
+stock_commission_rate = "0.0003"
+stock_min_commission = "5"
+stock_stamp_duty_rate = "0.0005"
+future_commission_rate = "0.000023"
+future_close_today_rate = "0.00023"
+
+[[strategies]]
+id = "stock_ma_600519"
+kind = "rust"
+name = "dual_ma_stock"
+enabled = true
+[strategies.params]
+symbol = "600519.SH"
+short_window = 5
+long_window = 20
+order_quantity = "100"
+
+[[strategies]]
+id = "future_breakout_IF2506"
+kind = "rust"
+name = "futures_trend_breakout"
+enabled = true
+[strategies.params]
+symbol = "IF2506.CFFEX"
+entry_window = 20
+exit_window = 10
+order_quantity = "1"

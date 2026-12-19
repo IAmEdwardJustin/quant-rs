@@ -1,0 +1,13 @@
+[package]
+name = "quant-broker"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+quant-core.workspace = true
+rust_decimal.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+rust_decimal_macros.workspace = true

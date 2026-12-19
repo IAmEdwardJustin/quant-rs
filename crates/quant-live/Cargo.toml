@@ -1,0 +1,14 @@
+[package]
+name = "quant-live"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+quant-core.workspace = true
+quant-broker.workspace = true
+rust_decimal.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+rusqlite.workspace = true

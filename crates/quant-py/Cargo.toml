@@ -1,0 +1,24 @@
+[package]
+name = "quant-py"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "quant_rs"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+extension-module = ["pyo3/extension-module"]
+
+[dependencies]
+quant-core.workspace = true
+quant-broker.workspace = true
+quant-data.workspace = true
+quant-analytics.workspace = true
+quant-strategies.workspace = true
+quant-engine.workspace = true
+rust_decimal.workspace = true
+serde_json.workspace = true
+pyo3.workspace = true

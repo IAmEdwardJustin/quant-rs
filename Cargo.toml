@@ -1,0 +1,45 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/quant-core",
+    "crates/quant-broker",
+    "crates/quant-data",
+    "crates/quant-analytics",
+    "crates/quant-strategies",
+    "crates/quant-engine",
+    "crates/quant-py",
+    "crates/quant-live",
+    "crates/quant-server",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+rust_decimal = { version = "1.36", features = ["serde", "serde-with-str", "maths"] }
+rust_decimal_macros = "1.36"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+chrono = { version = "0.4", features = ["serde"] }
+csv = "1.3"
+toml = "0.8"
+rayon = "1.10"
+pyo3 = { version = "0.23", features = ["auto-initialize"] }
+tokio = { version = "1.43", features = ["full"] }
+axum = "0.8"
+tower-http = { version = "0.6", features = ["cors", "trace", "fs"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+
+quant-core = { path = "crates/quant-core" }
+quant-broker = { path = "crates/quant-broker" }
+quant-data = { path = "crates/quant-data" }
+quant-analytics = { path = "crates/quant-analytics" }
+quant-strategies = { path = "crates/quant-strategies" }
+quant-engine = { path = "crates/quant-engine" }
+quant-py = { path = "crates/quant-py" }
+quant-live = { path = "crates/quant-live" }
